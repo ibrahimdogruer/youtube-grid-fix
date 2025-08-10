@@ -33,7 +33,7 @@ Bu eklenti, eski düzeni sevenler için satır başına **6 video** olacak şeki
 ## 📷 Öncesi & Sonrası
 | Önce (3 sütun) | Sonra (6 sütun) |
 |---------------|----------------|
-| ![Before](<img width="1917" height="965" alt="before" src="https://github.com/user-attachments/assets/84b12d2c-04df-4013-a327-576611c0a5a7" />) | ![After](<img width="1916" height="967" alt="after" src="https://github.com/user-attachments/assets/62a24908-9bda-4fb8-b0ad-dd41739d13a7" />) |
+| ![Before](https://github.com/user-attachments/assets/84b12d2c-04df-4013-a327-576611c0a5a7) | ![After](https://github.com/user-attachments/assets/62a24908-9bda-4fb8-b0ad-dd41739d13a7) |
 
 ---
 
